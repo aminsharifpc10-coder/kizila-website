@@ -5,9 +5,18 @@ const LINKS = {
   ecom: "https://www.instagram.com/kizila_ecom?lqvp=MXBpMzd4bjh0MXlqbg==",       // Kizila Ecom
   travel: "https://www.instagram.com/ourindiatravel?cnvx=MTFmNXliOWFkMTMzbA=="    // Our India Travels
 };
+
+/* Members: paste each person's portfolio link between the quotes */
+const MEMBERS = {
+  yusuf: "yusuf-islam.html"   // Yusuf Islam portfolio page (file in this folder)
+};
 /* ================================ */
 document.documentElement.classList.add("js");
 document.querySelectorAll("[data-ig]").forEach(a => a.href = LINKS[a.dataset.ig]);
+document.querySelectorAll("[data-member]").forEach(a => {
+  const url = MEMBERS[a.dataset.member];
+  if (url) a.href = url; else a.removeAttribute("target");
+});
 document.getElementById("yr").textContent = new Date().getFullYear();
 
 const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
