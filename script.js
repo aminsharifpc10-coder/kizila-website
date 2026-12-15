@@ -1,7 +1,9 @@
 /* ===== EDIT YOUR LINKS HERE ===== */
 const LINKS = {
   bts:  "https://www.instagram.com/btsofkizila?lqvp=bGVrcHRyNXl4c2Fi",   // BTS of Kizila page
-  main: "https://www.instagram.com/kizila.in?lqvp=MTkyeWZjcGVkNGdjbw==" // main Kizila page
+  main: "https://www.instagram.com/kizila.in?lqvp=MTkyeWZjcGVkNGdjbw==", // main Kizila page
+  ecom: "https://www.instagram.com/kizila_ecom?lqvp=MXBpMzd4bjh0MXlqbg==",       // Kizila Ecom
+  travel: "https://www.instagram.com/ourindiatravel?cnvx=MTFmNXliOWFkMTMzbA=="    // Our India Travels
 };
 /* ================================ */
 document.documentElement.classList.add("js");
